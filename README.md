@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey there, I'm OmniscientCentipede57 🙌
 
-<!--
-**OmniscientCentipede57/OmniscientCentipede57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · TypeScript & React
 
-Here are some ideas to get you started:
+### What I'm up to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Building a notes app
+- 🧪 Exploring CSS
+
+### Spoken languages
+
+- Native Arabic, learning Catalan
+
+### A few things about me
+
+- 💬 Ask me about web performance
+- 🔭 Currently building a small CLI tool
+
+### Beyond code
+
+- Into guitar and sci-fi movies
+- Collecting hobbies faster than time
